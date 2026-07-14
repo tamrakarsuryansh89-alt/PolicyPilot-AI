@@ -106,6 +106,9 @@ st.markdown(
         margin-bottom: 0.85rem;
         padding: 0.25rem;
     }
+    div[data-testid="stChatMessage"] * {
+    color: #111827 !important;
+}
 
     .stButton > button {
         border-radius: 0.85rem;
@@ -346,7 +349,7 @@ for idx, turn in enumerate(st.session_state.turns):
         st.write(turn["question"])
 
     with st.chat_message("assistant", avatar="🧠"):
-        st.markdown(turn["answer"])
+        st.write(turn["answer"])
 
         result = turn.get("result", {})
 
